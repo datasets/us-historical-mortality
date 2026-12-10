@@ -1,4 +1,4 @@
-Historical CDC/NCHS age-adjusted death rates and life expectancy from 1900 through 2018. This archive contains 1,071 year–race–sex observations and 595 observations for five selected causes of death. It contains age-adjusted rates, not crude death rates or death counts, and does not extend past 2018.
+Historical CDC/NCHS age-adjusted death rates and life expectancy from 1900 through 2018. It contains age-adjusted rates, not crude death rates or death counts, and does not extend past 2018.
 
 ## What stands out
 
@@ -7,6 +7,8 @@ Life expectancy at birth for all races, both sexes fell from about 51 years in 1
 The published all-races, both-sexes age-adjusted death rate fell about 71%, from roughly 2,500 deaths per 100,000 in 1900 to 720 in 2018. This is not a comparison of identical geographic populations: the early death rates cover a changing group of Death Registration States, with nationwide coverage beginning in 1933.
 
 ## Data and interpretation
+
+The archive contains 1,071 year–race–sex observations and 595 observations for five selected causes of death.
 
 - [Death rates and life expectancy CSV](https://datahub.io/core/us-historical-mortality/_r/-/data/death-rates-life-expectancy.csv): one row per year, source race category and sex. All three race labels and all three sex categories are preserved.
 - [Selected major causes CSV](https://datahub.io/core/us-historical-mortality/_r/-/data/major-causes.csv): one row per year and cause—Accidents, Cancer, Heart Disease, Influenza and Pneumonia, or Stroke. These five categories are not an exhaustive accounting of deaths.
