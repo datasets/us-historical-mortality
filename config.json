@@ -1,0 +1,12 @@
+{
+  "contentExclude": [
+    "archive",
+    "scripts",
+    "AGENTS.md",
+    "build.ts",
+    "fetch.ts",
+    ".github",
+    ".gitignore",
+    ".datahubignore"
+  ]
+}

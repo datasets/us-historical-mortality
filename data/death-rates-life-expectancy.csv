@@ -1,0 +1,1072 @@
+year,race,sex,age_adjusted_death_rate_per_100000,life_expectancy_years,geographic_coverage,race_comparability_note
+1900,All Races,Both Sexes,2518.0,47.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1900,All Races,Female,2410.4,48.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1900,All Races,Male,2630.8,46.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1900,Black,Both Sexes,3423.3,33,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1900,Black,Female,3308.0,33.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1900,Black,Male,3576.5,32.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1900,White,Both Sexes,2501.2,47.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1900,White,Female,2394.0,48.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1900,White,Male,2613.2,46.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1901,All Races,Both Sexes,2473.1,49.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1901,All Races,Female,2350.5,50.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1901,All Races,Male,2600.5,47.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1901,Black,Both Sexes,3338.4,33.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1901,Black,Female,3167.2,35.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1901,Black,Male,3524.8,32.2,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1901,White,Both Sexes,2456.2,49.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1901,White,Female,2334.7,51,Death Registration States (changing coverage),historical_race_definitions_apply
+1901,White,Male,2582.3,48,Death Registration States (changing coverage),historical_race_definitions_apply
+1902,All Races,Both Sexes,2301.3,51.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1902,All Races,Female,2162.8,53.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1902,All Races,Male,2447.9,49.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1902,Black,Both Sexes,3190.4,34.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1902,Black,Female,3003.4,36.4,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1902,Black,Male,3399.8,32.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1902,White,Both Sexes,2284.3,51.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1902,White,Female,2146.4,53.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1902,White,Male,2430.1,50.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1903,All Races,Both Sexes,2379.0,50.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1903,All Races,Female,2250.6,52,Death Registration States (changing coverage),historical_race_definitions_apply
+1903,All Races,Male,2513.5,49.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1903,Black,Both Sexes,3373.7,33.1,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1903,Black,Female,3210.9,34.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1903,Black,Male,3546.5,31.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1903,White,Both Sexes,2359.8,50.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1903,White,Female,2231.5,52.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1903,White,Male,2494.2,49.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1904,All Races,Both Sexes,2502.5,47.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1904,All Races,Female,2358.8,49.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1904,All Races,Male,2652.9,46.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1904,Black,Both Sexes,3586.2,30.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1904,Black,Female,3362.4,32.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1904,Black,Male,3845.7,29.1,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1904,White,Both Sexes,2481.9,48,Death Registration States (changing coverage),historical_race_definitions_apply
+1904,White,Female,2339.7,49.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1904,White,Male,2630.5,46.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1905,All Races,Both Sexes,2423.7,48.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1905,All Races,Female,2287.7,50.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1905,All Races,Male,2565.5,47.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1905,Black,Both Sexes,3440.1,31.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1905,Black,Female,3247.5,33.1,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1905,Black,Male,3654.7,29.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1905,White,Both Sexes,2404.1,49.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1905,White,Female,2269.0,50.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1905,White,Male,2544.7,47.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1906,All Races,Both Sexes,2399.0,48.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1906,All Races,Female,2244.6,50.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1906,All Races,Male,2553.6,46.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1906,Black,Both Sexes,3223.4,32.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1906,Black,Female,3115.4,33.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1906,Black,Male,3341.0,31.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1906,White,Both Sexes,2374.8,49.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1906,White,Female,2220.8,51.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1906,White,Male,2529.3,47.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1907,All Races,Both Sexes,2494.4,47.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1907,All Races,Female,2327.3,49.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1907,All Races,Male,2660.3,45.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1907,Black,Both Sexes,3295.1,32.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1907,Black,Female,3179.3,34,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1907,Black,Male,3408.1,31.1,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1907,White,Both Sexes,2470.8,48.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1907,White,Female,2303.8,50.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1907,White,Male,2637.0,46,Death Registration States (changing coverage),historical_race_definitions_apply
+1908,All Races,Both Sexes,2298.9,51.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1908,All Races,Female,2162.3,52.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1908,All Races,Male,2433.4,49.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1908,Black,Both Sexes,3048.2,34.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1908,Black,Female,2963.6,36,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1908,Black,Male,3140.0,33.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1908,White,Both Sexes,2278.1,51.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1908,White,Female,2141.8,53.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1908,White,Male,2412.3,49.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1909,All Races,Both Sexes,2249.2,52.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1909,All Races,Female,2111.5,53.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1909,All Races,Male,2385.7,50.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1909,Black,Both Sexes,3006.9,35.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1909,Black,Female,2875.6,37.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1909,Black,Male,3149.0,34.2,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1909,White,Both Sexes,2228.5,52.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1909,White,Female,2092.1,54.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1909,White,Male,2363.8,50.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1910,All Races,Both Sexes,2317.2,50,Death Registration States (changing coverage),historical_race_definitions_apply
+1910,All Races,Female,2171.3,51.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1910,All Races,Male,2459.9,48.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1910,Black,Both Sexes,2983.5,35.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1910,Black,Female,2875.3,37.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1910,Black,Male,3087.5,33.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1910,White,Both Sexes,2299.4,50.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1910,White,Female,2154.0,52,Death Registration States (changing coverage),historical_race_definitions_apply
+1910,White,Male,2441.9,48.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1911,All Races,Both Sexes,2245.4,52.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1911,All Races,Female,2112.1,54.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1911,All Races,Male,2374.5,50.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1911,Black,Both Sexes,3000.6,36.4,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1911,Black,Female,2899.8,38.2,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1911,Black,Male,3094.2,34.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1911,White,Both Sexes,2221.3,53,Death Registration States (changing coverage),historical_race_definitions_apply
+1911,White,Female,2088.3,54.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1911,White,Male,2350.3,51.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1912,All Races,Both Sexes,2211.7,53.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1912,All Races,Female,2067.2,55.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1912,All Races,Male,2352.8,51.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1912,Black,Both Sexes,2959.2,37.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1912,Black,Female,2807.7,40,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1912,Black,Male,3114.2,35.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1912,White,Both Sexes,2187.9,53.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1912,White,Female,2045.1,56.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1912,White,Male,2327.5,51.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1913,All Races,Both Sexes,2206.5,52.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1913,All Races,Female,2058.1,55,Death Registration States (changing coverage),historical_race_definitions_apply
+1913,All Races,Male,2351.2,50.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1913,Black,Both Sexes,2906.6,38.4,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1913,Black,Female,2802.7,40.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1913,Black,Male,3011.9,36.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1913,White,Both Sexes,2176.7,53,Death Registration States (changing coverage),historical_race_definitions_apply
+1913,White,Female,2027.6,55.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1913,White,Male,2322.1,50.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1914,All Races,Both Sexes,2149.3,54.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1914,All Races,Female,2009.0,56.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1914,All Races,Male,2286.1,52,Death Registration States (changing coverage),historical_race_definitions_apply
+1914,Black,Both Sexes,2914.6,38.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1914,Black,Female,2810.1,40.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1914,Black,Male,3017.4,37.1,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1914,White,Both Sexes,2116.8,54.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1914,White,Female,1976.1,57.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1914,White,Male,2254.1,52.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1915,All Races,Both Sexes,2174.8,54.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1915,All Races,Female,2044.3,56.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1915,All Races,Male,2302.6,52.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1915,Black,Both Sexes,3021.8,38.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1915,Black,Female,2948.8,40.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1915,Black,Male,3104.1,37.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1915,White,Both Sexes,2139.4,55.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1915,White,Female,2008.4,57.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1915,White,Male,2267.8,53.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1916,All Races,Both Sexes,2266.6,51.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1916,All Races,Female,2123.3,54.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1916,All Races,Male,2406.2,49.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1916,Black,Both Sexes,2940.3,41.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1916,Black,Female,2853.6,43.1,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1916,Black,Male,3035.1,39.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1916,White,Both Sexes,2223.9,52.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1916,White,Female,2078.3,55.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1916,White,Male,2365.6,50.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1917,All Races,Both Sexes,2275.9,50.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1917,All Races,Female,2119.9,54,Death Registration States (changing coverage),historical_race_definitions_apply
+1917,All Races,Male,2427.8,48.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1917,Black,Both Sexes,3069.6,38.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1917,Black,Female,2970.6,40.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1917,Black,Male,3172.8,37,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1917,White,Both Sexes,2221.5,52,Death Registration States (changing coverage),historical_race_definitions_apply
+1917,White,Female,2063.3,55.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1917,White,Male,2375.9,49.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1918,All Races,Both Sexes,2541.6,39.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1918,All Races,Female,2342.8,42.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1918,All Races,Male,2740.5,36.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1918,Black,Both Sexes,3411.9,31.1,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1918,Black,Female,3304.3,32.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1918,Black,Male,3532.5,29.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1918,White,Both Sexes,2477.7,39.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1918,White,Female,2274.9,43.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1918,White,Male,2680.7,37.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1919,All Races,Both Sexes,2057.2,54.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1919,All Races,Female,1973.1,56,Death Registration States (changing coverage),historical_race_definitions_apply
+1919,All Races,Male,2141.5,53.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1919,Black,Both Sexes,2648.5,44.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1919,Black,Female,2663.2,44.4,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1919,Black,Male,2650.0,44.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1919,White,Both Sexes,2005.6,55.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1919,White,Female,1915.1,57.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1919,White,Male,2096.0,54.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1920,All Races,Both Sexes,2147.1,54.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1920,All Races,Female,2081.3,54.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1920,All Races,Male,2213.2,53.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1920,Black,Both Sexes,2743.3,45.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1920,Black,Female,2756.2,45.2,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1920,Black,Male,2748.4,45.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1920,White,Both Sexes,2096.3,54.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1920,White,Female,2025.9,55.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1920,White,Male,2166.6,54.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1921,All Races,Both Sexes,1958.2,60.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1921,All Races,Female,1890.4,61.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1921,All Races,Male,2025.0,60,Death Registration States (changing coverage),historical_race_definitions_apply
+1921,Black,Both Sexes,2459.8,51.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1921,Black,Female,2475.0,51.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1921,Black,Male,2461.2,51.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1921,White,Both Sexes,1914.9,61.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1921,White,Female,1842.3,62.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1921,White,Male,1986.2,60.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1922,All Races,Both Sexes,2049.5,59.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1922,All Races,Female,1965.1,61,Death Registration States (changing coverage),historical_race_definitions_apply
+1922,All Races,Male,2131.8,58.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1922,Black,Both Sexes,2507.8,52.4,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1922,Black,Female,2476.1,53,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1922,Black,Male,2560.4,51.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1922,White,Both Sexes,2004.4,60.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1922,White,Female,1917.7,61.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1922,White,Male,2088.2,59.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1923,All Races,Both Sexes,2141.4,57.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1923,All Races,Female,2050.5,58.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1923,All Races,Male,2229.5,56.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1923,Black,Both Sexes,2717.8,48.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1923,Black,Female,2657.8,48.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1923,Black,Male,2803.9,47.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1923,White,Both Sexes,2087.0,58.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1923,White,Female,1995.9,59.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1923,White,Male,2174.2,57.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1924,All Races,Both Sexes,2038.0,59.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1924,All Races,Female,1927.2,61.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1924,All Races,Male,2146.9,58.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1924,Black,Both Sexes,2806.5,46.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1924,Black,Female,2693.2,47.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1924,Black,Male,2947.0,45.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1924,White,Both Sexes,1968.7,61.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1924,White,Female,1860.6,63.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1924,White,Male,2073.7,59.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1925,All Races,Both Sexes,2068.7,59,Death Registration States (changing coverage),historical_race_definitions_apply
+1925,All Races,Female,1957.1,60.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1925,All Races,Male,2178.0,57.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1925,Black,Both Sexes,2858.7,45.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1925,Black,Female,2741.9,46.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1925,Black,Male,3000.7,44.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1925,White,Both Sexes,1999.1,60.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1925,White,Female,1890.5,62.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1925,White,Male,2104.4,59.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1926,All Races,Both Sexes,2146.2,56.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1926,All Races,Female,2028.0,58,Death Registration States (changing coverage),historical_race_definitions_apply
+1926,All Races,Male,2262.2,55.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1926,Black,Both Sexes,2906.0,44.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1926,Black,Female,2778.0,45.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1926,Black,Male,3054.7,43.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1926,White,Both Sexes,2078.8,58.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1926,White,Female,1963.8,59.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1926,White,Male,2190.6,57,Death Registration States (changing coverage),historical_race_definitions_apply
+1927,All Races,Both Sexes,1989.5,60.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1927,All Races,Female,1863.8,62.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1927,All Races,Male,2113.8,59,Death Registration States (changing coverage),historical_race_definitions_apply
+1927,Black,Both Sexes,2676.2,48.2,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1927,Black,Female,2565.5,48.9,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1927,Black,Male,2801.1,47.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1927,White,Both Sexes,1925.6,62,Death Registration States (changing coverage),historical_race_definitions_apply
+1927,White,Female,1800.4,63.9,Death Registration States (changing coverage),historical_race_definitions_apply
+1927,White,Male,2048.6,60.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1928,All Races,Both Sexes,2124.6,56.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1928,All Races,Female,1990.5,58.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1928,All Races,Male,2256.3,55.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1928,Black,Both Sexes,2835.5,46.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1928,Black,Female,2703.1,47,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1928,Black,Male,2980.3,45.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1928,White,Both Sexes,2053.0,58.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1928,White,Female,1920.2,60,Death Registration States (changing coverage),historical_race_definitions_apply
+1928,White,Male,2182.8,57,Death Registration States (changing coverage),historical_race_definitions_apply
+1929,All Races,Both Sexes,2081.2,57.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1929,All Races,Female,1940.9,58.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1929,All Races,Male,2219.7,55.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1929,Black,Both Sexes,2832.6,46.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1929,Black,Female,2664.8,47.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1929,Black,Male,3012.6,45.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1929,White,Both Sexes,2006.8,58.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1929,White,Female,1869.9,60.3,Death Registration States (changing coverage),historical_race_definitions_apply
+1929,White,Male,2141.2,57.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1930,All Races,Both Sexes,1943.8,59.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1930,All Races,Female,1798.3,61.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1930,All Races,Male,2088.8,58.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1930,Black,Both Sexes,2682.9,48.1,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1930,Black,Female,2530.1,49.2,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1930,Black,Male,2845.5,47.3,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1930,White,Both Sexes,1870.7,61.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1930,White,Female,1726.6,63.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1930,White,Male,2013.8,59.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1931,All Races,Both Sexes,1895.1,61.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1931,All Races,Female,1743.6,63.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1931,All Races,Male,2047.4,59.4,Death Registration States (changing coverage),historical_race_definitions_apply
+1931,Black,Both Sexes,2516.0,50.4,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1931,Black,Female,2362.8,51.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1931,Black,Male,2680.3,49.5,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1931,White,Both Sexes,1832.5,62.6,Death Registration States (changing coverage),historical_race_definitions_apply
+1931,White,Female,1681.8,64.7,Death Registration States (changing coverage),historical_race_definitions_apply
+1931,White,Male,1983.6,60.8,Death Registration States (changing coverage),historical_race_definitions_apply
+1932,All Races,Both Sexes,1897.1,62.1,Death Registration States (changing coverage),historical_race_definitions_apply
+1932,All Races,Female,1758.4,63.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1932,All Races,Male,2036.4,61,Death Registration States (changing coverage),historical_race_definitions_apply
+1932,Black,Both Sexes,2397.3,53.7,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1932,Black,Female,2256.1,54.6,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1932,Black,Male,2550.0,52.8,Death Registration States (changing coverage),source_label_conflicts_with_documented_availability
+1932,White,Both Sexes,1845.1,63.2,Death Registration States (changing coverage),historical_race_definitions_apply
+1932,White,Female,1707.3,64.5,Death Registration States (changing coverage),historical_race_definitions_apply
+1932,White,Male,1982.9,62,Death Registration States (changing coverage),historical_race_definitions_apply
+1933,All Races,Both Sexes,1850.1,63.3,United States,historical_race_definitions_apply
+1933,All Races,Female,1699.1,65.1,United States,historical_race_definitions_apply
+1933,All Races,Male,2002.0,61.7,United States,historical_race_definitions_apply
+1933,Black,Both Sexes,2307.9,54.7,United States,source_label_conflicts_with_documented_availability
+1933,Black,Female,2174.1,56,United States,source_label_conflicts_with_documented_availability
+1933,Black,Male,2452.1,53.5,United States,source_label_conflicts_with_documented_availability
+1933,White,Both Sexes,1800.5,64.3,United States,historical_race_definitions_apply
+1933,White,Female,1649.4,66.3,United States,historical_race_definitions_apply
+1933,White,Male,1952.2,62.7,United States,historical_race_definitions_apply
+1934,All Races,Both Sexes,1888.2,61.1,United States,historical_race_definitions_apply
+1934,All Races,Female,1720.7,63.3,United States,historical_race_definitions_apply
+1934,All Races,Male,2056.7,59.3,United States,historical_race_definitions_apply
+1934,Black,Both Sexes,2386.5,51.8,United States,source_label_conflicts_with_documented_availability
+1934,Black,Female,2213.4,53.7,United States,source_label_conflicts_with_documented_availability
+1934,Black,Male,2567.5,50.2,United States,source_label_conflicts_with_documented_availability
+1934,White,Both Sexes,1834.0,62.4,United States,historical_race_definitions_apply
+1934,White,Female,1668.1,64.6,United States,historical_race_definitions_apply
+1934,White,Male,2000.7,60.5,United States,historical_race_definitions_apply
+1935,All Races,Both Sexes,1860.1,61.7,United States,historical_race_definitions_apply
+1935,All Races,Female,1690.6,63.9,United States,historical_race_definitions_apply
+1935,All Races,Male,2031.2,59.9,United States,historical_race_definitions_apply
+1935,Black,Both Sexes,2316.0,53.1,United States,source_label_conflicts_with_documented_availability
+1935,Black,Female,2136.5,55.2,United States,source_label_conflicts_with_documented_availability
+1935,Black,Male,2502.9,51.3,United States,source_label_conflicts_with_documented_availability
+1935,White,Both Sexes,1809.9,62.9,United States,historical_race_definitions_apply
+1935,White,Female,1642.0,65,United States,historical_race_definitions_apply
+1935,White,Male,1979.3,61,United States,historical_race_definitions_apply
+1936,All Races,Both Sexes,1963.7,58.5,United States,historical_race_definitions_apply
+1936,All Races,Female,1780.6,60.6,United States,historical_race_definitions_apply
+1936,All Races,Male,2148.5,56.6,United States,historical_race_definitions_apply
+1936,Black,Both Sexes,2496.6,49,United States,source_label_conflicts_with_documented_availability
+1936,Black,Female,2278.7,51.4,United States,source_label_conflicts_with_documented_availability
+1936,Black,Male,2722.4,47,United States,source_label_conflicts_with_documented_availability
+1936,White,Both Sexes,1906.6,59.8,United States,historical_race_definitions_apply
+1936,White,Female,1727.4,61.9,United States,historical_race_definitions_apply
+1936,White,Male,2087.0,58,United States,historical_race_definitions_apply
+1937,All Races,Both Sexes,1882.6,60,United States,historical_race_definitions_apply
+1937,All Races,Female,1695.1,62.4,United States,historical_race_definitions_apply
+1937,All Races,Male,2072.8,58,United States,historical_race_definitions_apply
+1937,Black,Both Sexes,2374.0,50.3,United States,source_label_conflicts_with_documented_availability
+1937,Black,Female,2158.5,52.5,United States,source_label_conflicts_with_documented_availability
+1937,Black,Male,2596.1,48.3,United States,source_label_conflicts_with_documented_availability
+1937,White,Both Sexes,1829.1,61.4,United States,historical_race_definitions_apply
+1937,White,Female,1644.3,63.8,United States,historical_race_definitions_apply
+1937,White,Male,2016.5,59.3,United States,historical_race_definitions_apply
+1938,All Races,Both Sexes,1764.3,63.5,United States,historical_race_definitions_apply
+1938,All Races,Female,1599.1,65.3,United States,historical_race_definitions_apply
+1938,All Races,Male,1932.4,61.9,United States,historical_race_definitions_apply
+1938,Black,Both Sexes,2217.2,52.9,United States,source_label_conflicts_with_documented_availability
+1938,Black,Female,2057.1,54.3,United States,source_label_conflicts_with_documented_availability
+1938,Black,Male,2384.3,51.7,United States,source_label_conflicts_with_documented_availability
+1938,White,Both Sexes,1714.8,65,United States,historical_race_definitions_apply
+1938,White,Female,1549.4,66.8,United States,historical_race_definitions_apply
+1938,White,Male,1882.7,63.2,United States,historical_race_definitions_apply
+1939,All Races,Both Sexes,1766.9,63.7,United States,historical_race_definitions_apply
+1939,All Races,Female,1599.8,65.4,United States,historical_race_definitions_apply
+1939,All Races,Male,1937.2,62.1,United States,historical_race_definitions_apply
+1939,Black,Both Sexes,2157.0,54.5,United States,source_label_conflicts_with_documented_availability
+1939,Black,Female,1992.4,56,United States,source_label_conflicts_with_documented_availability
+1939,Black,Male,2328.1,53.2,United States,source_label_conflicts_with_documented_availability
+1939,White,Both Sexes,1724.0,64.9,United States,historical_race_definitions_apply
+1939,White,Female,1556.8,66.6,United States,historical_race_definitions_apply
+1939,White,Male,1894.4,63.3,United States,historical_race_definitions_apply
+1940,All Races,Both Sexes,1785.0,62.9,United States,historical_race_definitions_apply
+1940,All Races,Female,1599.4,65.2,United States,historical_race_definitions_apply
+1940,All Races,Male,1976.0,60.8,United States,historical_race_definitions_apply
+1940,Black,Both Sexes,2254.1,53.1,United States,source_label_conflicts_with_documented_availability
+1940,Black,Female,2057.5,54.9,United States,source_label_conflicts_with_documented_availability
+1940,Black,Male,2458.9,51.5,United States,source_label_conflicts_with_documented_availability
+1940,White,Both Sexes,1735.3,64.2,United States,historical_race_definitions_apply
+1940,White,Female,1550.4,66.6,United States,historical_race_definitions_apply
+1940,White,Male,1925.2,62.1,United States,historical_race_definitions_apply
+1941,All Races,Both Sexes,1694.6,64.8,United States,historical_race_definitions_apply
+1941,All Races,Female,1502.4,66.8,United States,historical_race_definitions_apply
+1941,All Races,Male,1894.3,63.1,United States,historical_race_definitions_apply
+1941,Black,Both Sexes,2142.8,53.8,United States,source_label_conflicts_with_documented_availability
+1941,Black,Female,1945.9,55.3,United States,source_label_conflicts_with_documented_availability
+1941,Black,Male,2351.1,52.5,United States,source_label_conflicts_with_documented_availability
+1941,White,Both Sexes,1645.0,66.2,United States,historical_race_definitions_apply
+1941,White,Female,1453.2,68.5,United States,historical_race_definitions_apply
+1941,White,Male,1844.1,64.4,United States,historical_race_definitions_apply
+1942,All Races,Both Sexes,1635.8,66.2,United States,historical_race_definitions_apply
+1942,All Races,Female,1444.7,67.9,United States,historical_race_definitions_apply
+1942,All Races,Male,1835.1,64.7,United States,historical_race_definitions_apply
+1942,Black,Both Sexes,1988.9,56.6,United States,source_label_conflicts_with_documented_availability
+1942,Black,Female,1803.7,58.2,United States,source_label_conflicts_with_documented_availability
+1942,Black,Male,2187.8,55.4,United States,source_label_conflicts_with_documented_availability
+1942,White,Both Sexes,1594.8,67.3,United States,historical_race_definitions_apply
+1942,White,Female,1403.6,69.4,United States,historical_race_definitions_apply
+1942,White,Male,1793.7,65.9,United States,historical_race_definitions_apply
+1943,All Races,Both Sexes,1702.4,63.3,United States,historical_race_definitions_apply
+1943,All Races,Female,1507.8,64.4,United States,historical_race_definitions_apply
+1943,All Races,Male,1907.7,62.4,United States,historical_race_definitions_apply
+1943,Black,Both Sexes,2006.9,55.6,United States,source_label_conflicts_with_documented_availability
+1943,Black,Female,1837.6,56.1,United States,source_label_conflicts_with_documented_availability
+1943,Black,Male,2189.9,55.4,United States,source_label_conflicts_with_documented_availability
+1943,White,Both Sexes,1665.8,64.2,United States,historical_race_definitions_apply
+1943,White,Female,1469.1,65.7,United States,historical_race_definitions_apply
+1943,White,Male,1872.9,63.2,United States,historical_race_definitions_apply
+1944,All Races,Both Sexes,1618.5,65.2,United States,historical_race_definitions_apply
+1944,All Races,Female,1428.4,66.8,United States,historical_race_definitions_apply
+1944,All Races,Male,1821.6,63.6,United States,historical_race_definitions_apply
+1944,Black,Both Sexes,1904.5,56.6,United States,source_label_conflicts_with_documented_availability
+1944,Black,Female,1733.6,57.7,United States,source_label_conflicts_with_documented_availability
+1944,Black,Male,2084.9,55.8,United States,source_label_conflicts_with_documented_availability
+1944,White,Both Sexes,1582.8,66.2,United States,historical_race_definitions_apply
+1944,White,Female,1391.1,68.4,United States,historical_race_definitions_apply
+1944,White,Male,1788.0,64.5,United States,historical_race_definitions_apply
+1945,All Races,Both Sexes,1575.4,65.9,United States,historical_race_definitions_apply
+1945,All Races,Female,1376.8,67.9,United States,historical_race_definitions_apply
+1945,All Races,Male,1791.6,63.6,United States,historical_race_definitions_apply
+1945,Black,Both Sexes,1808.8,57.7,United States,source_label_conflicts_with_documented_availability
+1945,Black,Female,1634.8,59.6,United States,source_label_conflicts_with_documented_availability
+1945,Black,Male,2002.7,56.1,United States,source_label_conflicts_with_documented_availability
+1945,White,Both Sexes,1544.3,66.8,United States,historical_race_definitions_apply
+1945,White,Female,1344.7,69.5,United States,historical_race_definitions_apply
+1945,White,Male,1761.6,64.4,United States,historical_race_definitions_apply
+1946,All Races,Both Sexes,1529.7,66.7,United States,historical_race_definitions_apply
+1946,All Races,Female,1342.8,69.4,United States,historical_race_definitions_apply
+1946,All Races,Male,1727.6,64.4,United States,historical_race_definitions_apply
+1946,Black,Both Sexes,1711.7,59.1,United States,source_label_conflicts_with_documented_availability
+1946,Black,Female,1556.8,61,United States,source_label_conflicts_with_documented_availability
+1946,Black,Male,1878.6,57.5,United States,source_label_conflicts_with_documented_availability
+1946,White,Both Sexes,1505.0,67.5,United States,historical_race_definitions_apply
+1946,White,Female,1315.2,70.3,United States,historical_race_definitions_apply
+1946,White,Male,1706.1,65.1,United States,historical_race_definitions_apply
+1947,All Races,Both Sexes,1532.0,66.8,United States,historical_race_definitions_apply
+1947,All Races,Female,1332.5,69.7,United States,historical_race_definitions_apply
+1947,All Races,Male,1743.0,64.4,United States,historical_race_definitions_apply
+1947,Black,Both Sexes,1749.7,59.7,United States,source_label_conflicts_with_documented_availability
+1947,Black,Female,1586.1,61.9,United States,source_label_conflicts_with_documented_availability
+1947,Black,Male,1922.8,57.9,United States,source_label_conflicts_with_documented_availability
+1947,White,Both Sexes,1503.5,67.6,United States,historical_race_definitions_apply
+1947,White,Female,1301.6,70.5,United States,historical_race_definitions_apply
+1947,White,Male,1718.6,65.2,United States,historical_race_definitions_apply
+1948,All Races,Both Sexes,1501.7,67.2,United States,historical_race_definitions_apply
+1948,All Races,Female,1296.4,69.9,United States,historical_race_definitions_apply
+1948,All Races,Male,1720.5,64.6,United States,historical_race_definitions_apply
+1948,Black,Both Sexes,1766.9,60,United States,source_label_conflicts_with_documented_availability
+1948,Black,Female,1580.0,62.5,United States,source_label_conflicts_with_documented_availability
+1948,Black,Male,1954.3,58.1,United States,source_label_conflicts_with_documented_availability
+1948,White,Both Sexes,1469.9,68,United States,historical_race_definitions_apply
+1948,White,Female,1263.7,71,United States,historical_race_definitions_apply
+1948,White,Male,1691.2,65.5,United States,historical_race_definitions_apply
+1949,All Races,Both Sexes,1457.3,68,United States,historical_race_definitions_apply
+1949,All Races,Female,1252.6,70.7,United States,historical_race_definitions_apply
+1949,All Races,Male,1676.7,65.2,United States,historical_race_definitions_apply
+1949,Black,Both Sexes,1739.9,60.6,United States,source_label_conflicts_with_documented_availability
+1949,Black,Female,1572.2,62.7,United States,source_label_conflicts_with_documented_availability
+1949,Black,Male,1915.4,58.9,United States,source_label_conflicts_with_documented_availability
+1949,White,Both Sexes,1424.3,68.8,United States,historical_race_definitions_apply
+1949,White,Female,1217.3,71.9,United States,historical_race_definitions_apply
+1949,White,Male,1647.8,66.2,United States,historical_race_definitions_apply
+1950,All Races,Both Sexes,1446.0,68.2,United States,historical_race_definitions_apply
+1950,All Races,Female,1236.0,71.1,United States,historical_race_definitions_apply
+1950,All Races,Male,1674.2,65.6,United States,historical_race_definitions_apply
+1950,Black,Both Sexes,1757.6,60.8,United States,source_label_conflicts_with_documented_availability
+1950,Black,Female,1574.1,62.9,United States,source_label_conflicts_with_documented_availability
+1950,Black,Male,1949.5,59.1,United States,source_label_conflicts_with_documented_availability
+1950,White,Both Sexes,1410.8,69.1,United States,historical_race_definitions_apply
+1950,White,Female,1198.0,72.2,United States,historical_race_definitions_apply
+1950,White,Male,1642.5,66.5,United States,historical_race_definitions_apply
+1951,All Races,Both Sexes,1423.5,68.4,United States,historical_race_definitions_apply
+1951,All Races,Female,1213.4,71.4,United States,historical_race_definitions_apply
+1951,All Races,Male,1651.7,65.6,United States,historical_race_definitions_apply
+1951,Black,Both Sexes,1698.2,61.2,United States,source_label_conflicts_with_documented_availability
+1951,Black,Female,1508.3,63.4,United States,source_label_conflicts_with_documented_availability
+1951,Black,Male,1903.4,59.2,United States,source_label_conflicts_with_documented_availability
+1951,White,Both Sexes,1391.0,69.3,United States,historical_race_definitions_apply
+1951,White,Female,1179.1,72.4,United States,historical_race_definitions_apply
+1951,White,Male,1621.7,66.5,United States,historical_race_definitions_apply
+1952,All Races,Both Sexes,1394.6,68.6,United States,historical_race_definitions_apply
+1952,All Races,Female,1186.7,71.6,United States,historical_race_definitions_apply
+1952,All Races,Male,1620.8,65.8,United States,historical_race_definitions_apply
+1952,Black,Both Sexes,1671.3,61.4,United States,source_label_conflicts_with_documented_availability
+1952,Black,Female,1465.0,63.8,United States,source_label_conflicts_with_documented_availability
+1952,Black,Male,1894.1,59.1,United States,source_label_conflicts_with_documented_availability
+1952,White,Both Sexes,1361.7,69.5,United States,historical_race_definitions_apply
+1952,White,Female,1153.3,72.6,United States,historical_race_definitions_apply
+1952,White,Male,1588.5,66.6,United States,historical_race_definitions_apply
+1953,All Races,Both Sexes,1385.6,68.8,United States,historical_race_definitions_apply
+1953,All Races,Female,1172.6,72,United States,historical_race_definitions_apply
+1953,All Races,Male,1619.0,66,United States,historical_race_definitions_apply
+1953,Black,Both Sexes,1641.2,62,United States,source_label_conflicts_with_documented_availability
+1953,Black,Female,1434.3,64.5,United States,source_label_conflicts_with_documented_availability
+1953,Black,Male,1863.1,59.7,United States,source_label_conflicts_with_documented_availability
+1953,White,Both Sexes,1354.6,69.7,United States,historical_race_definitions_apply
+1953,White,Female,1141.0,73,United States,historical_race_definitions_apply
+1953,White,Male,1589.0,66.8,United States,historical_race_definitions_apply
+1954,All Races,Both Sexes,1314.8,69.6,United States,historical_race_definitions_apply
+1954,All Races,Female,1109.7,72.8,United States,historical_race_definitions_apply
+1954,All Races,Male,1540.7,66.7,United States,historical_race_definitions_apply
+1954,Black,Both Sexes,1514.8,63.4,United States,source_label_conflicts_with_documented_availability
+1954,Black,Female,1326.3,65.9,United States,source_label_conflicts_with_documented_availability
+1954,Black,Male,1726.6,61.1,United States,source_label_conflicts_with_documented_availability
+1954,White,Both Sexes,1288.6,70.5,United States,historical_race_definitions_apply
+1954,White,Female,1081.8,73.7,United States,historical_race_definitions_apply
+1954,White,Male,1516.3,67.5,United States,historical_race_definitions_apply
+1955,All Races,Both Sexes,1332.3,69.6,United States,historical_race_definitions_apply
+1955,All Races,Female,1121.9,72.8,United States,historical_race_definitions_apply
+1955,All Races,Male,1565.2,66.7,United States,historical_race_definitions_apply
+1955,Black,Both Sexes,1510.2,63.7,United States,source_label_conflicts_with_documented_availability
+1955,Black,Female,1326.7,66.1,United States,source_label_conflicts_with_documented_availability
+1955,Black,Male,1707.5,61.4,United States,source_label_conflicts_with_documented_availability
+1955,White,Both Sexes,1308.3,70.5,United States,historical_race_definitions_apply
+1955,White,Female,1095.4,73.7,United States,historical_race_definitions_apply
+1955,White,Male,1544.7,67.4,United States,historical_race_definitions_apply
+1956,All Races,Both Sexes,1333.7,69.7,United States,historical_race_definitions_apply
+1956,All Races,Female,1117.5,72.9,United States,historical_race_definitions_apply
+1956,All Races,Male,1575.5,66.7,United States,historical_race_definitions_apply
+1956,Black,Both Sexes,1519.2,63.6,United States,source_label_conflicts_with_documented_availability
+1956,Black,Female,1331.9,66.1,United States,source_label_conflicts_with_documented_availability
+1956,Black,Male,1724.1,61.3,United States,source_label_conflicts_with_documented_availability
+1956,White,Both Sexes,1309.0,70.5,United States,historical_race_definitions_apply
+1956,White,Female,1089.9,73.9,United States,historical_race_definitions_apply
+1956,White,Male,1554.4,67.5,United States,historical_race_definitions_apply
+1957,All Races,Both Sexes,1356.7,69.5,United States,historical_race_definitions_apply
+1957,All Races,Female,1134.5,72.7,United States,historical_race_definitions_apply
+1957,All Races,Male,1606.7,66.4,United States,historical_race_definitions_apply
+1957,Black,Both Sexes,1571.7,63,United States,source_label_conflicts_with_documented_availability
+1957,Black,Female,1374.6,65.5,United States,source_label_conflicts_with_documented_availability
+1957,Black,Male,1797.0,60.7,United States,source_label_conflicts_with_documented_availability
+1957,White,Both Sexes,1328.7,70.3,United States,historical_race_definitions_apply
+1957,White,Female,1104.1,73.7,United States,historical_race_definitions_apply
+1957,White,Male,1581.7,67.2,United States,historical_race_definitions_apply
+1958,All Races,Both Sexes,1343.4,69.6,United States,historical_race_definitions_apply
+1958,All Races,Female,1120.9,72.9,United States,historical_race_definitions_apply
+1958,All Races,Male,1596.3,66.6,United States,historical_race_definitions_apply
+1958,Black,Both Sexes,1552.1,63.4,United States,source_label_conflicts_with_documented_availability
+1958,Black,Female,1354.6,65.8,United States,source_label_conflicts_with_documented_availability
+1958,Black,Male,1779.2,61,United States,source_label_conflicts_with_documented_availability
+1958,White,Both Sexes,1316.3,70.5,United States,historical_race_definitions_apply
+1958,White,Female,1090.8,73.9,United States,historical_race_definitions_apply
+1958,White,Male,1573.1,67.4,United States,historical_race_definitions_apply
+1959,All Races,Both Sexes,1317.3,69.9,United States,historical_race_definitions_apply
+1959,All Races,Female,1093.5,73.2,United States,historical_race_definitions_apply
+1959,All Races,Male,1573.4,66.8,United States,historical_race_definitions_apply
+1959,Black,Both Sexes,1504.4,63.9,United States,source_label_conflicts_with_documented_availability
+1959,Black,Female,1305.0,66.5,United States,source_label_conflicts_with_documented_availability
+1959,Black,Male,1724.7,61.3,United States,source_label_conflicts_with_documented_availability
+1959,White,Both Sexes,1291.9,70.7,United States,historical_race_definitions_apply
+1959,White,Female,1065.3,74.2,United States,historical_race_definitions_apply
+1959,White,Male,1552.1,67.5,United States,historical_race_definitions_apply
+1960,All Races,Both Sexes,1339.2,69.7,United States,historical_race_definitions_apply
+1960,All Races,Female,1105.3,73.1,United States,historical_race_definitions_apply
+1960,All Races,Male,1609.0,66.6,United States,historical_race_definitions_apply
+1960,Black,Both Sexes,1549.0,63.6,United States,historical_race_categories_inconsistent
+1960,Black,Female,1340.5,66.3,United States,historical_race_categories_inconsistent
+1960,Black,Male,1777.6,61.1,United States,historical_race_categories_inconsistent
+1960,White,Both Sexes,1311.3,70.6,United States,historical_race_definitions_apply
+1960,White,Female,1074.4,74.1,United States,historical_race_definitions_apply
+1960,White,Male,1586.0,67.4,United States,historical_race_definitions_apply
+1961,All Races,Both Sexes,1298.8,70.2,United States,historical_race_definitions_apply
+1961,All Races,Female,1068.5,73.6,United States,historical_race_definitions_apply
+1961,All Races,Male,1567.6,67.1,United States,historical_race_definitions_apply
+1961,Black,Both Sexes,1492.2,64.5,United States,historical_race_categories_inconsistent
+1961,Black,Female,1295.9,67.1,United States,historical_race_categories_inconsistent
+1961,Black,Male,1713.3,62,United States,historical_race_categories_inconsistent
+1961,White,Both Sexes,1272.2,71,United States,historical_race_definitions_apply
+1961,White,Female,1038.8,74.6,United States,historical_race_definitions_apply
+1961,White,Male,1547.3,67.8,United States,historical_race_definitions_apply
+1962,All Races,Both Sexes,1323.6,70.1,United States,historical_race_definitions_apply
+1962,All Races,Female,1087.1,73.5,United States,historical_race_definitions_apply
+1962,All Races,Male,1604.4,66.9,United States,historical_race_definitions_apply
+1962,Black,Both Sexes,1532.0,64.2,United States,historical_race_categories_inconsistent
+1962,Black,Female,1324.5,66.9,United States,historical_race_categories_inconsistent
+1962,Black,Male,1775.4,61.6,United States,historical_race_categories_inconsistent
+1962,White,Both Sexes,1292.4,70.9,United States,historical_race_definitions_apply
+1962,White,Female,1052.6,74.5,United States,historical_race_definitions_apply
+1962,White,Male,1579.1,67.7,United States,historical_race_definitions_apply
+1963,All Races,Both Sexes,1346.3,69.9,United States,historical_race_definitions_apply
+1963,All Races,Female,1098.5,73.4,United States,historical_race_definitions_apply
+1963,All Races,Male,1644.0,66.6,United States,historical_race_definitions_apply
+1963,Black,Both Sexes,1581.5,63.7,United States,historical_race_categories_inconsistent
+1963,Black,Female,1347.8,66.6,United States,historical_race_categories_inconsistent
+1963,Black,Male,1859.0,61,United States,historical_race_categories_inconsistent
+1963,White,Both Sexes,1312.5,70.8,United States,historical_race_definitions_apply
+1963,White,Female,1062.6,74.4,United States,historical_race_definitions_apply
+1963,White,Male,1614.7,67.4,United States,historical_race_definitions_apply
+1964,All Races,Both Sexes,1303.8,70.2,United States,historical_race_definitions_apply
+1964,All Races,Female,1061.5,73.7,United States,historical_race_definitions_apply
+1964,All Races,Male,1597.0,66.8,United States,historical_race_definitions_apply
+1964,Black,Both Sexes,1507.1,64.2,United States,historical_race_categories_inconsistent
+1964,Black,Female,1284.1,67.3,United States,historical_race_categories_inconsistent
+1964,Black,Male,1768.1,61.3,United States,historical_race_categories_inconsistent
+1964,White,Both Sexes,1275.2,71,United States,historical_race_definitions_apply
+1964,White,Female,1030.9,74.7,United States,historical_race_definitions_apply
+1964,White,Male,1572.0,67.7,United States,historical_race_definitions_apply
+1965,All Races,Both Sexes,1306.5,70.2,United States,historical_race_definitions_apply
+1965,All Races,Female,1056.1,73.8,United States,historical_race_definitions_apply
+1965,All Races,Male,1614.3,66.8,United States,historical_race_definitions_apply
+1965,Black,Both Sexes,1508.9,64.3,United States,historical_race_categories_inconsistent
+1965,Black,Female,1266.0,67.6,United States,historical_race_categories_inconsistent
+1965,Black,Male,1791.0,61.2,United States,historical_race_categories_inconsistent
+1965,White,Both Sexes,1278.3,71.1,United States,historical_race_definitions_apply
+1965,White,Female,1026.7,74.8,United States,historical_race_definitions_apply
+1965,White,Male,1589.9,67.6,United States,historical_race_definitions_apply
+1966,All Races,Both Sexes,1309.0,70.2,United States,historical_race_definitions_apply
+1966,All Races,Female,1055.3,73.9,United States,historical_race_definitions_apply
+1966,All Races,Male,1624.2,66.7,United States,historical_race_definitions_apply
+1966,Black,Both Sexes,1529.7,64.2,United States,historical_race_categories_inconsistent
+1966,Black,Female,1274.6,67.6,United States,historical_race_categories_inconsistent
+1966,Black,Male,1832.4,60.9,United States,historical_race_categories_inconsistent
+1966,White,Both Sexes,1278.7,71.1,United States,historical_race_definitions_apply
+1966,White,Female,1024.7,74.8,United States,historical_race_definitions_apply
+1966,White,Male,1595.7,67.5,United States,historical_race_definitions_apply
+1967,All Races,Both Sexes,1274.0,70.5,United States,historical_race_definitions_apply
+1967,All Races,Female,1020.5,74.3,United States,historical_race_definitions_apply
+1967,All Races,Male,1591.8,67,United States,historical_race_definitions_apply
+1967,Black,Both Sexes,1466.9,64.9,United States,historical_race_categories_inconsistent
+1967,Black,Female,1209.7,68.5,United States,historical_race_categories_inconsistent
+1967,Black,Male,1767.2,61.4,United States,historical_race_categories_inconsistent
+1967,White,Both Sexes,1246.4,71.4,United States,historical_race_definitions_apply
+1967,White,Female,992.9,75.2,United States,historical_race_definitions_apply
+1967,White,Male,1566.9,67.8,United States,historical_race_definitions_apply
+1968,All Races,Both Sexes,1304.5,70.2,United States,historical_race_definitions_apply
+1968,All Races,Female,1043.5,74.1,United States,historical_race_definitions_apply
+1968,All Races,Male,1635.2,66.6,United States,historical_race_definitions_apply
+1968,Black,Both Sexes,1615.6,64.1,United States,historical_race_definitions_apply
+1968,Black,Female,1325.6,67.9,United States,historical_race_definitions_apply
+1968,Black,Male,1976.8,60.4,United States,historical_race_definitions_apply
+1968,White,Both Sexes,1271.4,71.1,United States,historical_race_definitions_apply
+1968,White,Female,1012.2,75,United States,historical_race_definitions_apply
+1968,White,Male,1602.7,67.5,United States,historical_race_definitions_apply
+1969,All Races,Both Sexes,1271.8,70.5,United States,historical_race_definitions_apply
+1969,All Races,Female,1013.4,74.4,United States,historical_race_definitions_apply
+1969,All Races,Male,1601.4,66.8,United States,historical_race_definitions_apply
+1969,Black,Both Sexes,1570.4,64.5,United States,historical_race_definitions_apply
+1969,Black,Female,1274.9,68.6,United States,historical_race_definitions_apply
+1969,Black,Male,1934.4,60.6,United States,historical_race_definitions_apply
+1969,White,Both Sexes,1240.2,71.4,United States,historical_race_definitions_apply
+1969,White,Female,984.2,75.3,United States,historical_race_definitions_apply
+1969,White,Male,1570.4,67.7,United States,historical_race_definitions_apply
+1970,All Races,Both Sexes,1222.6,70.8,United States,historical_race_definitions_apply
+1970,All Races,Female,971.4,74.7,United States,historical_race_definitions_apply
+1970,All Races,Male,1542.1,67.1,United States,historical_race_definitions_apply
+1970,Black,Both Sexes,1518.1,64.1,United States,historical_race_definitions_apply
+1970,Black,Female,1228.7,68.3,United States,historical_race_definitions_apply
+1970,Black,Male,1873.9,60,United States,historical_race_definitions_apply
+1970,White,Both Sexes,1193.3,71.7,United States,historical_race_definitions_apply
+1970,White,Female,944.0,75.6,United States,historical_race_definitions_apply
+1970,White,Male,1513.7,68,United States,historical_race_definitions_apply
+1971,All Races,Both Sexes,1213.1,71.1,United States,historical_race_definitions_apply
+1971,All Races,Female,960.6,75,United States,historical_race_definitions_apply
+1971,All Races,Male,1542.5,67.4,United States,historical_race_definitions_apply
+1971,Black,Both Sexes,1481.3,64.6,United States,historical_race_definitions_apply
+1971,Black,Female,1196.8,68.9,United States,historical_race_definitions_apply
+1971,Black,Male,1836.1,60.5,United States,historical_race_definitions_apply
+1971,White,Both Sexes,1183.8,72,United States,historical_race_definitions_apply
+1971,White,Female,933.4,75.8,United States,historical_race_definitions_apply
+1971,White,Male,1514.4,68.3,United States,historical_race_definitions_apply
+1972,All Races,Both Sexes,1214.8,71.2,United States,historical_race_definitions_apply
+1972,All Races,Female,958.7,75.1,United States,historical_race_definitions_apply
+1972,All Races,Male,1551.1,67.4,United States,historical_race_definitions_apply
+1972,Black,Both Sexes,1486.3,64.7,United States,historical_race_definitions_apply
+1972,Black,Female,1181.2,69.1,United States,historical_race_definitions_apply
+1972,Black,Male,1871.8,60.4,United States,historical_race_definitions_apply
+1972,White,Both Sexes,1185.3,72,United States,historical_race_definitions_apply
+1972,White,Female,932.9,75.9,United States,historical_race_definitions_apply
+1972,White,Male,1520.2,68.3,United States,historical_race_definitions_apply
+1973,All Races,Both Sexes,1201.2,71.4,United States,historical_race_definitions_apply
+1973,All Races,Female,947.8,75.3,United States,historical_race_definitions_apply
+1973,All Races,Male,1537.5,67.6,United States,historical_race_definitions_apply
+1973,Black,Both Sexes,1473.3,65,United States,historical_race_definitions_apply
+1973,Black,Female,1179.7,69.3,United States,historical_race_definitions_apply
+1973,Black,Male,1849.5,60.9,United States,historical_race_definitions_apply
+1973,White,Both Sexes,1171.5,72.2,United States,historical_race_definitions_apply
+1973,White,Female,921.4,76.1,United States,historical_race_definitions_apply
+1973,White,Male,1507.2,68.5,United States,historical_race_definitions_apply
+1974,All Races,Both Sexes,1151.8,72,United States,historical_race_definitions_apply
+1974,All Races,Female,907.5,75.9,United States,historical_race_definitions_apply
+1974,All Races,Male,1478.5,68.2,United States,historical_race_definitions_apply
+1974,Black,Both Sexes,1397.7,66,United States,historical_race_definitions_apply
+1974,Black,Female,1109.7,70.3,United States,historical_race_definitions_apply
+1974,Black,Male,1769.5,61.7,United States,historical_race_definitions_apply
+1974,White,Both Sexes,1125.2,72.8,United States,historical_race_definitions_apply
+1974,White,Female,884.2,76.7,United States,historical_race_definitions_apply
+1974,White,Male,1450.8,69,United States,historical_race_definitions_apply
+1975,All Races,Both Sexes,1094.4,72.6,United States,historical_race_definitions_apply
+1975,All Races,Female,855.1,76.6,United States,historical_race_definitions_apply
+1975,All Races,Male,1417.4,68.8,United States,historical_race_definitions_apply
+1975,Black,Both Sexes,1327.5,66.8,United States,historical_race_definitions_apply
+1975,Black,Female,1042.4,71.3,United States,historical_race_definitions_apply
+1975,Black,Male,1697.0,62.4,United States,historical_race_definitions_apply
+1975,White,Both Sexes,1069.4,73.4,United States,historical_race_definitions_apply
+1975,White,Female,834.1,77.3,United States,historical_race_definitions_apply
+1975,White,Male,1391.1,69.5,United States,historical_race_definitions_apply
+1976,All Races,Both Sexes,1084.1,72.9,United States,historical_race_definitions_apply
+1976,All Races,Female,849.4,76.8,United States,historical_race_definitions_apply
+1976,All Races,Male,1404.3,69.1,United States,historical_race_definitions_apply
+1976,Black,Both Sexes,1311.2,67.2,United States,historical_race_definitions_apply
+1976,Black,Female,1031.2,71.6,United States,historical_race_definitions_apply
+1976,Black,Male,1676.0,62.9,United States,historical_race_definitions_apply
+1976,White,Both Sexes,1060.0,73.6,United States,historical_race_definitions_apply
+1976,White,Female,828.9,77.5,United States,historical_race_definitions_apply
+1976,White,Male,1379.5,69.9,United States,historical_race_definitions_apply
+1977,All Races,Both Sexes,1051.6,73.3,United States,historical_race_definitions_apply
+1977,All Races,Female,820.7,77.2,United States,historical_race_definitions_apply
+1977,All Races,Male,1369.3,69.5,United States,historical_race_definitions_apply
+1977,Black,Both Sexes,1286.0,67.7,United States,historical_race_definitions_apply
+1977,Black,Female,1012.2,72,United States,historical_race_definitions_apply
+1977,Black,Male,1647.9,63.4,United States,historical_race_definitions_apply
+1977,White,Both Sexes,1027.1,74,United States,historical_race_definitions_apply
+1977,White,Female,799.7,77.9,United States,historical_race_definitions_apply
+1977,White,Male,1343.5,70.2,United States,historical_race_definitions_apply
+1978,All Races,Both Sexes,1043.7,73.5,United States,historical_race_definitions_apply
+1978,All Races,Female,816.4,77.3,United States,historical_race_definitions_apply
+1978,All Races,Male,1358.1,69.6,United States,historical_race_definitions_apply
+1978,Black,Both Sexes,1267.7,68.1,United States,historical_race_definitions_apply
+1978,Black,Female,995.1,72.4,United States,historical_race_definitions_apply
+1978,Black,Male,1626.9,63.7,United States,historical_race_definitions_apply
+1978,White,Both Sexes,1020.1,74.1,United States,historical_race_definitions_apply
+1978,White,Female,796.6,78,United States,historical_race_definitions_apply
+1978,White,Male,1332.5,70.4,United States,historical_race_definitions_apply
+1979,All Races,Both Sexes,1010.6,73.9,United States,historical_race_definitions_apply
+1979,All Races,Female,789.9,77.8,United States,historical_race_definitions_apply
+1979,All Races,Male,1316.2,70,United States,historical_race_definitions_apply
+1979,Black,Both Sexes,1238.5,68.5,United States,historical_race_definitions_apply
+1979,Black,Female,967.1,72.9,United States,historical_race_definitions_apply
+1979,Black,Male,1601.5,64,United States,historical_race_definitions_apply
+1979,White,Both Sexes,986.8,74.6,United States,historical_race_definitions_apply
+1979,White,Female,770.1,78.4,United States,historical_race_definitions_apply
+1979,White,Male,1289.5,70.8,United States,historical_race_definitions_apply
+1980,All Races,Both Sexes,1038.7,73.7,United States,historical_race_definitions_apply
+1980,All Races,Female,817.7,77.4,United States,historical_race_definitions_apply
+1980,All Races,Male,1347.6,70,United States,historical_race_definitions_apply
+1980,Black,Both Sexes,1312.9,68.1,United States,historical_race_definitions_apply
+1980,Black,Female,1031.8,72.5,United States,historical_race_definitions_apply
+1980,Black,Male,1695.5,63.8,United States,historical_race_definitions_apply
+1980,White,Both Sexes,1012.5,74.4,United States,historical_race_definitions_apply
+1980,White,Female,796.0,78.1,United States,historical_race_definitions_apply
+1980,White,Male,1317.4,70.7,United States,historical_race_definitions_apply
+1981,All Races,Both Sexes,1007.0,74.1,United States,historical_race_definitions_apply
+1981,All Races,Female,792.7,77.8,United States,historical_race_definitions_apply
+1981,All Races,Male,1308.2,70.4,United States,historical_race_definitions_apply
+1981,Black,Both Sexes,1256.5,68.9,United States,historical_race_definitions_apply
+1981,Black,Female,985.7,73.2,United States,historical_race_definitions_apply
+1981,Black,Male,1626.6,64.5,United States,historical_race_definitions_apply
+1981,White,Both Sexes,984.0,74.8,United States,historical_race_definitions_apply
+1981,White,Female,773.6,78.4,United States,historical_race_definitions_apply
+1981,White,Male,1282.4,71.1,United States,historical_race_definitions_apply
+1982,All Races,Both Sexes,984.9,74.5,United States,historical_race_definitions_apply
+1982,All Races,Female,776.4,78.1,United States,historical_race_definitions_apply
+1982,All Races,Male,1279.9,70.8,United States,historical_race_definitions_apply
+1982,Black,Both Sexes,1220.1,69.4,United States,historical_race_definitions_apply
+1982,Black,Female,958.8,73.6,United States,historical_race_definitions_apply
+1982,Black,Male,1580.0,65.1,United States,historical_race_definitions_apply
+1982,White,Both Sexes,963.5,75.1,United States,historical_race_definitions_apply
+1982,White,Female,758.6,78.7,United States,historical_race_definitions_apply
+1982,White,Male,1255.9,71.5,United States,historical_race_definitions_apply
+1983,All Races,Both Sexes,990.0,74.6,United States,historical_race_definitions_apply
+1983,All Races,Female,783.3,78.1,United States,historical_race_definitions_apply
+1983,All Races,Male,1284.4,71,United States,historical_race_definitions_apply
+1983,Black,Both Sexes,1239.8,69.4,United States,historical_race_definitions_apply
+1983,Black,Female,980.2,73.5,United States,historical_race_definitions_apply
+1983,Black,Male,1600.5,65.2,United States,historical_race_definitions_apply
+1983,White,Both Sexes,967.4,75.2,United States,historical_race_definitions_apply
+1983,White,Female,764.1,78.7,United States,historical_race_definitions_apply
+1983,White,Male,1259.8,71.6,United States,historical_race_definitions_apply
+1984,All Races,Both Sexes,982.1,74.7,United States,historical_race_definitions_apply
+1984,All Races,Female,779.4,78.2,United States,historical_race_definitions_apply
+1984,All Races,Male,1271.0,71.1,United States,historical_race_definitions_apply
+1984,Black,Both Sexes,1234.5,69.5,United States,historical_race_definitions_apply
+1984,Black,Female,974.9,73.6,United States,historical_race_definitions_apply
+1984,Black,Male,1597.1,65.3,United States,historical_race_definitions_apply
+1984,White,Both Sexes,959.4,75.3,United States,historical_race_definitions_apply
+1984,White,Female,760.5,78.7,United States,historical_race_definitions_apply
+1984,White,Male,1245.5,71.8,United States,historical_race_definitions_apply
+1985,All Races,Both Sexes,987.8,74.7,United States,historical_race_definitions_apply
+1985,All Races,Female,784.2,78.2,United States,historical_race_definitions_apply
+1985,All Races,Male,1277.6,71.1,United States,historical_race_definitions_apply
+1985,Black,Both Sexes,1259.1,69.3,United States,historical_race_definitions_apply
+1985,Black,Female,992.2,73.4,United States,historical_race_definitions_apply
+1985,Black,Male,1632.9,65,United States,historical_race_definitions_apply
+1985,White,Both Sexes,963.4,75.3,United States,historical_race_definitions_apply
+1985,White,Female,764.2,78.7,United States,historical_race_definitions_apply
+1985,White,Male,1249.5,71.8,United States,historical_race_definitions_apply
+1986,All Races,Both Sexes,978.4,74.7,United States,historical_race_definitions_apply
+1986,All Races,Female,778.5,78.2,United States,historical_race_definitions_apply
+1986,All Races,Male,1261.5,71.2,United States,historical_race_definitions_apply
+1986,Black,Both Sexes,1264.6,69.1,United States,historical_race_definitions_apply
+1986,Black,Female,992.7,73.4,United States,historical_race_definitions_apply
+1986,Black,Male,1648.4,64.8,United States,historical_race_definitions_apply
+1986,White,Both Sexes,952.8,75.4,United States,historical_race_definitions_apply
+1986,White,Female,758.0,78.8,United States,historical_race_definitions_apply
+1986,White,Male,1230.5,71.9,United States,historical_race_definitions_apply
+1987,All Races,Both Sexes,969.6,74.9,United States,historical_race_definitions_apply
+1987,All Races,Female,773.8,78.3,United States,historical_race_definitions_apply
+1987,All Races,Male,1245.7,71.4,United States,historical_race_definitions_apply
+1987,Black,Both Sexes,1260.9,69.1,United States,historical_race_definitions_apply
+1987,Black,Female,988.4,73.4,United States,historical_race_definitions_apply
+1987,Black,Male,1646.3,64.7,United States,historical_race_definitions_apply
+1987,White,Both Sexes,943.2,75.6,United States,historical_race_definitions_apply
+1987,White,Female,753.2,78.9,United States,historical_race_definitions_apply
+1987,White,Male,1213.1,72.1,United States,historical_race_definitions_apply
+1988,All Races,Both Sexes,975.1,74.9,United States,historical_race_definitions_apply
+1988,All Races,Female,780.5,78.3,United States,historical_race_definitions_apply
+1988,All Races,Male,1250.0,71.4,United States,historical_race_definitions_apply
+1988,Black,Both Sexes,1281.9,68.9,United States,historical_race_definitions_apply
+1988,Black,Female,1005.4,73.2,United States,historical_race_definitions_apply
+1988,Black,Male,1673.1,64.4,United States,historical_race_definitions_apply
+1988,White,Both Sexes,947.2,75.6,United States,historical_race_definitions_apply
+1988,White,Female,758.7,78.9,United States,historical_race_definitions_apply
+1988,White,Male,1215.5,72.2,United States,historical_race_definitions_apply
+1989,All Races,Both Sexes,949.9,75.1,United States,historical_race_definitions_apply
+1989,All Races,Female,761.3,78.5,United States,historical_race_definitions_apply
+1989,All Races,Male,1214.2,71.7,United States,historical_race_definitions_apply
+1989,Black,Both Sexes,1273.5,68.8,United States,historical_race_definitions_apply
+1989,Black,Female,995.8,73.3,United States,historical_race_definitions_apply
+1989,Black,Male,1666.1,64.3,United States,historical_race_definitions_apply
+1989,White,Both Sexes,919.8,75.9,United States,historical_race_definitions_apply
+1989,White,Female,738.3,79.2,United States,historical_race_definitions_apply
+1989,White,Male,1176.0,72.5,United States,historical_race_definitions_apply
+1990,All Races,Both Sexes,938.0,75.4,United States,historical_race_definitions_apply
+1990,All Races,Female,750.3,78.8,United States,historical_race_definitions_apply
+1990,All Races,Male,1202.0,71.8,United States,historical_race_definitions_apply
+1990,Black,Both Sexes,1248.5,69.1,United States,historical_race_definitions_apply
+1990,Black,Female,973.6,73.6,United States,historical_race_definitions_apply
+1990,Black,Male,1642.4,64.5,United States,historical_race_definitions_apply
+1990,White,Both Sexes,909.2,76.1,United States,historical_race_definitions_apply
+1990,White,Female,728.3,79.4,United States,historical_race_definitions_apply
+1990,White,Male,1165.3,72.7,United States,historical_race_definitions_apply
+1991,All Races,Both Sexes,921.9,75.5,United States,historical_race_definitions_apply
+1991,All Races,Female,737.9,78.9,United States,historical_race_definitions_apply
+1991,All Races,Male,1180.2,72,United States,historical_race_definitions_apply
+1991,Black,Both Sexes,1233.6,69.3,United States,historical_race_definitions_apply
+1991,Black,Female,961.8,73.8,United States,historical_race_definitions_apply
+1991,Black,Male,1624.1,64.6,United States,historical_race_definitions_apply
+1991,White,Both Sexes,893.0,76.3,United States,historical_race_definitions_apply
+1991,White,Female,715.9,79.6,United States,historical_race_definitions_apply
+1991,White,Male,1142.8,72.9,United States,historical_race_definitions_apply
+1992,All Races,Both Sexes,905.3,75.8,United States,historical_race_definitions_apply
+1992,All Races,Female,725.3,79.1,United States,historical_race_definitions_apply
+1992,All Races,Male,1158.0,72.3,United States,historical_race_definitions_apply
+1992,Black,Both Sexes,1205.3,69.6,United States,historical_race_definitions_apply
+1992,Black,Female,941.4,73.9,United States,historical_race_definitions_apply
+1992,Black,Male,1586.2,65,United States,historical_race_definitions_apply
+1992,White,Both Sexes,877.5,76.5,United States,historical_race_definitions_apply
+1992,White,Female,703.9,79.8,United States,historical_race_definitions_apply
+1992,White,Male,1122.2,73.2,United States,historical_race_definitions_apply
+1993,All Races,Both Sexes,925.8,75.5,United States,historical_race_definitions_apply
+1993,All Races,Female,745.6,78.8,United States,historical_race_definitions_apply
+1993,All Races,Male,1177.0,72.2,United States,historical_race_definitions_apply
+1993,Black,Both Sexes,1240.2,69.2,United States,historical_race_definitions_apply
+1993,Black,Female,968.6,73.7,United States,historical_race_definitions_apply
+1993,Black,Male,1631.1,64.6,United States,historical_race_definitions_apply
+1993,White,Both Sexes,896.8,76.3,United States,historical_race_definitions_apply
+1993,White,Female,723.9,79.5,United States,historical_race_definitions_apply
+1993,White,Male,1138.7,73.1,United States,historical_race_definitions_apply
+1994,All Races,Both Sexes,913.2,75.7,United States,historical_race_definitions_apply
+1994,All Races,Female,738.3,79,United States,historical_race_definitions_apply
+1994,All Races,Male,1155.1,72.4,United States,historical_race_definitions_apply
+1994,Black,Both Sexes,1216.2,69.5,United States,historical_race_definitions_apply
+1994,Black,Female,954.0,73.9,United States,historical_race_definitions_apply
+1994,Black,Male,1591.9,64.9,United States,historical_race_definitions_apply
+1994,White,Both Sexes,885.3,76.5,United States,historical_race_definitions_apply
+1994,White,Female,717.3,79.6,United States,historical_race_definitions_apply
+1994,White,Male,1118.4,73.3,United States,historical_race_definitions_apply
+1995,All Races,Both Sexes,909.5,75.8,United States,historical_race_definitions_apply
+1995,All Races,Female,739.2,78.9,United States,historical_race_definitions_apply
+1995,All Races,Male,1143.6,72.5,United States,historical_race_definitions_apply
+1995,Black,Both Sexes,1213.6,69.6,United States,historical_race_definitions_apply
+1995,Black,Female,955.7,73.9,United States,historical_race_definitions_apply
+1995,Black,Male,1585.2,65.2,United States,historical_race_definitions_apply
+1995,White,Both Sexes,882.0,76.5,United States,historical_race_definitions_apply
+1995,White,Female,718.4,79.6,United States,historical_race_definitions_apply
+1995,White,Male,1107.2,73.4,United States,historical_race_definitions_apply
+1996,All Races,Both Sexes,893.7,76.1,United States,historical_race_definitions_apply
+1996,All Races,Female,732.7,79.1,United States,historical_race_definitions_apply
+1996,All Races,Male,1115.2,73.1,United States,historical_race_definitions_apply
+1996,Black,Both Sexes,1177.6,70.2,United States,historical_race_definitions_apply
+1996,Black,Female,939.6,74.2,United States,historical_race_definitions_apply
+1996,Black,Male,1523.2,66.1,United States,historical_race_definitions_apply
+1996,White,Both Sexes,868.7,76.8,United States,historical_race_definitions_apply
+1996,White,Female,713.3,79.7,United States,historical_race_definitions_apply
+1996,White,Male,1082.5,73.9,United States,historical_race_definitions_apply
+1997,All Races,Both Sexes,877.7,76.5,United States,historical_race_definitions_apply
+1997,All Races,Female,725.3,79.4,United States,historical_race_definitions_apply
+1997,All Races,Male,1087.7,73.6,United States,historical_race_definitions_apply
+1997,Black,Both Sexes,1139.2,71.1,United States,historical_race_definitions_apply
+1997,Black,Female,921.6,74.7,United States,historical_race_definitions_apply
+1997,Black,Male,1458.2,67.2,United States,historical_race_definitions_apply
+1997,White,Both Sexes,855.4,77.1,United States,historical_race_definitions_apply
+1997,White,Female,707.5,79.9,United States,historical_race_definitions_apply
+1997,White,Male,1058.7,74.3,United States,historical_race_definitions_apply
+1998,All Races,Both Sexes,870.1,76.7,United States,historical_race_definitions_apply
+1998,All Races,Female,724.2,79.5,United States,historical_race_definitions_apply
+1998,All Races,Male,1068.9,73.8,United States,historical_race_definitions_apply
+1998,Black,Both Sexes,1127.1,71.3,United States,historical_race_definitions_apply
+1998,Black,Female,921.0,74.8,United States,historical_race_definitions_apply
+1998,Black,Male,1429.8,67.6,United States,historical_race_definitions_apply
+1998,White,Both Sexes,848.9,77.3,United States,historical_race_definitions_apply
+1998,White,Female,706.9,80,United States,historical_race_definitions_apply
+1998,White,Male,1041.6,74.5,United States,historical_race_definitions_apply
+1999,All Races,Both Sexes,875.6,76.7,United States,historical_race_definitions_apply
+1999,All Races,Female,734.0,79.4,United States,historical_race_definitions_apply
+1999,All Races,Male,1067.0,73.9,United States,historical_race_definitions_apply
+1999,Black,Both Sexes,1135.7,71.4,United States,historical_race_definitions_apply
+1999,Black,Female,933.6,74.7,United States,historical_race_definitions_apply
+1999,Black,Male,1432.6,67.8,United States,historical_race_definitions_apply
+1999,White,Both Sexes,854.6,77.3,United States,historical_race_definitions_apply
+1999,White,Female,716.6,79.9,United States,historical_race_definitions_apply
+1999,White,Male,1040.1,74.6,United States,historical_race_definitions_apply
+2000,All Races,Both Sexes,869.0,76.8,United States,historical_race_definitions_apply
+2000,All Races,Female,731.4,79.7,United States,historical_race_definitions_apply
+2000,All Races,Male,1053.8,74.3,United States,historical_race_definitions_apply
+2000,Black,Both Sexes,1121.4,71.8,United States,historical_race_definitions_apply
+2000,Black,Female,927.6,75.1,United States,historical_race_definitions_apply
+2000,Black,Male,1403.5,68.2,United States,historical_race_definitions_apply
+2000,White,Both Sexes,849.8,77.3,United States,historical_race_definitions_apply
+2000,White,Female,715.3,79.9,United States,historical_race_definitions_apply
+2000,White,Male,1029.4,74.7,United States,historical_race_definitions_apply
+2001,All Races,Both Sexes,858.8,77,United States,historical_race_definitions_apply
+2001,All Races,Female,725.6,79.5,United States,historical_race_definitions_apply
+2001,All Races,Male,1035.3,74.3,United States,historical_race_definitions_apply
+2001,Black,Both Sexes,1106.2,72,United States,historical_race_definitions_apply
+2001,Black,Female,917.9,75.3,United States,historical_race_definitions_apply
+2001,Black,Male,1380.5,68.5,United States,historical_race_definitions_apply
+2001,White,Both Sexes,840.7,77.5,United States,historical_race_definitions_apply
+2001,White,Female,710.4,80,United States,historical_race_definitions_apply
+2001,White,Male,1012.1,74.9,United States,historical_race_definitions_apply
+2002,All Races,Both Sexes,855.9,77,United States,historical_race_definitions_apply
+2002,All Races,Female,723.6,79.6,United States,historical_race_definitions_apply
+2002,All Races,Male,1030.6,74.4,United States,historical_race_definitions_apply
+2002,Black,Both Sexes,1097.3,72.2,United States,historical_race_definitions_apply
+2002,Black,Female,913.5,75.4,United States,historical_race_definitions_apply
+2002,Black,Male,1364.8,68.7,United States,historical_race_definitions_apply
+2002,White,Both Sexes,839.0,77.5,United States,historical_race_definitions_apply
+2002,White,Female,709.3,80.1,United States,historical_race_definitions_apply
+2002,White,Male,1009.0,74.9,United States,historical_race_definitions_apply
+2003,All Races,Both Sexes,843.5,77.6,United States,historical_race_definitions_apply
+2003,All Races,Female,715.2,79.7,United States,historical_race_definitions_apply
+2003,All Races,Male,1010.3,74.5,United States,historical_race_definitions_apply
+2003,Black,Both Sexes,1080.5,72.4,United States,historical_race_definitions_apply
+2003,Black,Female,898.3,75.7,United States,historical_race_definitions_apply
+2003,Black,Male,1343.5,68.9,United States,historical_race_definitions_apply
+2003,White,Both Sexes,827.1,77.7,United States,historical_race_definitions_apply
+2003,White,Female,701.6,80.2,United States,historical_race_definitions_apply
+2003,White,Male,988.8,75.1,United States,historical_race_definitions_apply
+2004,All Races,Both Sexes,813.7,77.5,United States,historical_race_definitions_apply
+2004,All Races,Female,690.5,80.1,United States,historical_race_definitions_apply
+2004,All Races,Male,973.3,75,United States,historical_race_definitions_apply
+2004,Black,Both Sexes,1043.8,72.9,United States,historical_race_definitions_apply
+2004,Black,Female,869.8,76.1,United States,historical_race_definitions_apply
+2004,Black,Male,1296.9,69.4,United States,historical_race_definitions_apply
+2004,White,Both Sexes,798.5,78.1,United States,historical_race_definitions_apply
+2004,White,Female,677.7,80.5,United States,historical_race_definitions_apply
+2004,White,Male,953.2,75.5,United States,historical_race_definitions_apply
+2005,All Races,Both Sexes,815.0,77.6,United States,historical_race_definitions_apply
+2005,All Races,Female,692.3,80.1,United States,historical_race_definitions_apply
+2005,All Races,Male,971.9,75,United States,historical_race_definitions_apply
+2005,Black,Both Sexes,1035.1,73,United States,historical_race_definitions_apply
+2005,Black,Female,862.7,76.2,United States,historical_race_definitions_apply
+2005,Black,Male,1281.3,69.5,United States,historical_race_definitions_apply
+2005,White,Both Sexes,801.1,78,United States,historical_race_definitions_apply
+2005,White,Female,680.9,80.5,United States,historical_race_definitions_apply
+2005,White,Male,952.9,75.5,United States,historical_race_definitions_apply
+2006,All Races,Both Sexes,791.8,77.8,United States,historical_race_definitions_apply
+2006,All Races,Female,672.2,80.3,United States,historical_race_definitions_apply
+2006,All Races,Male,943.4,75.2,United States,historical_race_definitions_apply
+2006,Black,Both Sexes,997.9,73.4,United States,historical_race_definitions_apply
+2006,Black,Female,828.4,76.7,United States,historical_race_definitions_apply
+2006,Black,Male,1239.5,69.9,United States,historical_race_definitions_apply
+2006,White,Both Sexes,779.3,78.3,United States,historical_race_definitions_apply
+2006,White,Female,662.3,80.7,United States,historical_race_definitions_apply
+2006,White,Male,925.8,75.8,United States,historical_race_definitions_apply
+2007,All Races,Both Sexes,775.3,78.1,United States,historical_race_definitions_apply
+2007,All Races,Female,658.1,80.6,United States,historical_race_definitions_apply
+2007,All Races,Male,922.9,75.5,United States,historical_race_definitions_apply
+2007,Black,Both Sexes,972.0,73.8,United States,historical_race_definitions_apply
+2007,Black,Female,808.1,77,United States,historical_race_definitions_apply
+2007,Black,Male,1204.8,70.3,United States,historical_race_definitions_apply
+2007,White,Both Sexes,764.3,78.5,United States,historical_race_definitions_apply
+2007,White,Female,649.4,80.9,United States,historical_race_definitions_apply
+2007,White,Male,907.1,76,United States,historical_race_definitions_apply
+2008,All Races,Both Sexes,774.9,78.2,United States,historical_race_definitions_apply
+2008,All Races,Female,660.0,80.6,United States,historical_race_definitions_apply
+2008,All Races,Male,918.8,75.6,United States,historical_race_definitions_apply
+2008,Black,Both Sexes,947.6,74.3,United States,historical_race_definitions_apply
+2008,Black,Female,792.0,77.3,United States,historical_race_definitions_apply
+2008,Black,Male,1168.0,70.9,United States,historical_race_definitions_apply
+2008,White,Both Sexes,767.2,78.5,United States,historical_race_definitions_apply
+2008,White,Female,653.7,80.9,United States,historical_race_definitions_apply
+2008,White,Male,907.1,76.1,United States,historical_race_definitions_apply
+2009,All Races,Both Sexes,749.6,78.5,United States,historical_race_definitions_apply
+2009,All Races,Female,636.8,80.9,United States,historical_race_definitions_apply
+2009,All Races,Male,890.9,76,United States,historical_race_definitions_apply
+2009,Black,Both Sexes,912.8,74.7,United States,historical_race_definitions_apply
+2009,Black,Female,763.3,77.7,United States,historical_race_definitions_apply
+2009,Black,Male,1123.1,71.4,United States,historical_race_definitions_apply
+2009,White,Both Sexes,742.8,78.8,United States,historical_race_definitions_apply
+2009,White,Female,631.3,81.2,United States,historical_race_definitions_apply
+2009,White,Male,880.5,76.4,United States,historical_race_definitions_apply
+2010,All Races,Both Sexes,747.0,78.7,United States,historical_race_definitions_apply
+2010,All Races,Female,634.9,81,United States,historical_race_definitions_apply
+2010,All Races,Male,887.1,76.2,United States,historical_race_definitions_apply
+2010,Black,Both Sexes,898.2,75.1,United States,historical_race_definitions_apply
+2010,Black,Female,752.5,78,United States,historical_race_definitions_apply
+2010,Black,Male,1104.0,71.8,United States,historical_race_definitions_apply
+2010,White,Both Sexes,741.8,78.9,United States,historical_race_definitions_apply
+2010,White,Female,630.8,81.3,United States,historical_race_definitions_apply
+2010,White,Male,878.5,76.5,United States,historical_race_definitions_apply
+2011,All Races,Both Sexes,741.3,78.7,United States,historical_race_definitions_apply
+2011,All Races,Female,632.4,81.1,United States,historical_race_definitions_apply
+2011,All Races,Male,875.3,76.3,United States,historical_race_definitions_apply
+2011,Black,Both Sexes,877.1,75.3,United States,historical_race_definitions_apply
+2011,Black,Female,739.8,78.2,United States,historical_race_definitions_apply
+2011,Black,Male,1067.1,72.2,United States,historical_race_definitions_apply
+2011,White,Both Sexes,738.8,79,United States,historical_race_definitions_apply
+2011,White,Female,630.3,81.3,United States,historical_race_definitions_apply
+2011,White,Male,870.2,76.6,United States,historical_race_definitions_apply
+2012,All Races,Both Sexes,732.8,78.8,United States,historical_race_definitions_apply
+2012,All Races,Female,624.7,81.2,United States,historical_race_definitions_apply
+2012,All Races,Male,865.1,76.4,United States,historical_race_definitions_apply
+2012,Black,Both Sexes,864.8,75.5,United States,historical_race_definitions_apply
+2012,Black,Female,723.9,78.4,United States,historical_race_definitions_apply
+2012,Black,Male,1058.6,72.3,United States,historical_race_definitions_apply
+2012,White,Both Sexes,730.9,79.1,United States,historical_race_definitions_apply
+2012,White,Female,623.8,81.4,United States,historical_race_definitions_apply
+2012,White,Male,860.0,76.7,United States,historical_race_definitions_apply
+2013,All Races,Both Sexes,731.9,78.8,United States,historical_race_definitions_apply
+2013,All Races,Female,623.5,81.2,United States,historical_race_definitions_apply
+2013,All Races,Male,863.6,76.4,United States,historical_race_definitions_apply
+2013,Black,Both Sexes,860.8,75.5,United States,historical_race_definitions_apply
+2013,Black,Female,720.6,78.4,United States,historical_race_definitions_apply
+2013,Black,Male,1052.8,72.3,United States,historical_race_definitions_apply
+2013,White,Both Sexes,731.0,79.1,United States,historical_race_definitions_apply
+2013,White,Female,623.6,81.4,United States,historical_race_definitions_apply
+2013,White,Male,859.2,76.7,United States,historical_race_definitions_apply
+2014,All Races,Both Sexes,724.6,78.9,United States,historical_race_definitions_apply
+2014,All Races,Female,616.7,81.3,United States,historical_race_definitions_apply
+2014,All Races,Male,855.1,76.5,United States,historical_race_definitions_apply
+2014,Black,Both Sexes,849.3,75.6,United States,historical_race_definitions_apply
+2014,Black,Female,713.3,78.5,United States,historical_race_definitions_apply
+2014,Black,Male,1034.0,72.5,United States,historical_race_definitions_apply
+2014,White,Both Sexes,725.4,79.1,United States,historical_race_definitions_apply
+2014,White,Female,617.6,81.4,United States,historical_race_definitions_apply
+2014,White,Male,853.4,76.7,United States,historical_race_definitions_apply
+2015,All Races,Both Sexes,733.1,78.7,United States,historical_race_definitions_apply
+2015,All Races,Female,624.2,81.1,United States,historical_race_definitions_apply
+2015,All Races,Male,863.2,76.3,United States,historical_race_definitions_apply
+2015,Black,Both Sexes,851.9,75.5,United States,historical_race_definitions_apply
+2015,Black,Female,710.8,78.5,United States,historical_race_definitions_apply
+2015,Black,Male,1040.3,72.2,United States,historical_race_definitions_apply
+2015,White,Both Sexes,735.0,78.9,United States,historical_race_definitions_apply
+2015,White,Female,627.0,81.3,United States,historical_race_definitions_apply
+2015,White,Male,861.9,76.6,United States,historical_race_definitions_apply
+2016,All Races,Both Sexes,728.8,78.7,United States,historical_race_definitions_apply
+2016,All Races,Female,617.5,81.1,United States,historical_race_definitions_apply
+2016,All Races,Male,861.0,76.2,United States,historical_race_definitions_apply
+2016,Black,Both Sexes,857.2,75.3,United States,historical_race_definitions_apply
+2016,Black,Female,712.9,78.3,United States,historical_race_definitions_apply
+2016,Black,Male,1049.5,72,United States,historical_race_definitions_apply
+2016,White,Both Sexes,729.9,78.9,United States,historical_race_definitions_apply
+2016,White,Female,619.4,81.3,United States,historical_race_definitions_apply
+2016,White,Male,858.9,76.4,United States,historical_race_definitions_apply
+2017,All Races,Both Sexes,731.9,78.6,United States,historical_race_definitions_apply
+2017,All Races,Female,619.7,81.1,United States,historical_race_definitions_apply
+2017,All Races,Male,864.5,76.1,United States,historical_race_definitions_apply
+2017,Black,Both Sexes,854.1,75.3,United States,historical_race_definitions_apply
+2017,Black,Female,706.1,78.5,United States,historical_race_definitions_apply
+2017,Black,Male,1049.5,71.9,United States,historical_race_definitions_apply
+2017,White,Both Sexes,734.5,78.8,United States,historical_race_definitions_apply
+2017,White,Female,623.5,81.2,United States,historical_race_definitions_apply
+2017,White,Male,863.4,76.4,United States,historical_race_definitions_apply
+2018,All Races,Both Sexes,723.6,78.7,United States,historical_race_definitions_apply
+2018,All Races,Female,611.3,81.2,United States,historical_race_definitions_apply
+2018,All Races,Male,855.5,76.2,United States,historical_race_definitions_apply
+2018,Black,Both Sexes,852.9,,United States,historical_race_definitions_apply
+2018,Black,Female,702.6,,United States,historical_race_definitions_apply
+2018,Black,Male,1051.5,,United States,historical_race_definitions_apply
+2018,White,Both Sexes,725.4,,United States,historical_race_definitions_apply
+2018,White,Female,614.6,,United States,historical_race_definitions_apply
+2018,White,Male,853.1,,United States,historical_race_definitions_apply

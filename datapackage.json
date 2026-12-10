@@ -1,0 +1,203 @@
+{
+  "name": "us-historical-mortality",
+  "title": "US historical mortality and life expectancy",
+  "description": "CDC/NCHS historical age-adjusted death rates and life expectancy by race and sex, plus five selected causes of death, 1900–2018. Frozen archive with geographic and race-comparability caveats.",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public Domain U.S. Government (USGOV_WORKS)",
+      "path": "https://www.usa.gov/government-works"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CDC/NCHS death rates and life expectancy at birth",
+      "path": "https://data.cdc.gov/resource/w9j2-ggv5.json"
+    },
+    {
+      "title": "CDC/NCHS age-adjusted death rates for selected major causes",
+      "path": "https://data.cdc.gov/resource/6rkc-nb2q.json"
+    },
+    {
+      "title": "CDC historical mortality definitions and coverage",
+      "path": "https://www.cdc.gov/nchs/nvss/mortality/hist293.htm"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10"
+  },
+  "resources": [
+    {
+      "name": "death-rates-life-expectancy",
+      "path": "data/death-rates-life-expectancy.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Observation year, 1900–2018."
+          },
+          {
+            "name": "race",
+            "type": "string",
+            "description": "Source race label retained verbatim. Black labels before 1960 conflict with CDC documentation; see race_comparability_note. Race definitions change over time."
+          },
+          {
+            "name": "sex",
+            "type": "string",
+            "description": "Source category: Both Sexes, Female or Male."
+          },
+          {
+            "name": "age_adjusted_death_rate_per_100000",
+            "type": "number",
+            "description": "Deaths per 100,000, adjusted to the 2000 US standard population; not a crude death rate. Source decimal strings retained."
+          },
+          {
+            "name": "life_expectancy_years",
+            "type": "number",
+            "description": "Life expectancy at birth in years. Six Black/White sex-specific or both-sexes rows lack values in 2018 and remain empty."
+          },
+          {
+            "name": "geographic_coverage",
+            "type": "string",
+            "description": "Death-rate geography: changing Death Registration States before 1933, United States from 1933. Early coverage is not the whole country."
+          },
+          {
+            "name": "race_comparability_note",
+            "type": "string",
+            "description": "Black before 1960: source_label_conflicts_with_documented_availability; Black 1960–1967: historical_race_categories_inconsistent; all other rows: historical_race_definitions_apply. None implies consistent definitions throughout history."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "race",
+          "sex"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "major-causes",
+      "path": "data/major-causes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Observation year, 1900–2018."
+          },
+          {
+            "name": "cause",
+            "type": "string",
+            "description": "One of five selected major causes; definitions may break across ICD revisions. This is not a complete list of causes."
+          },
+          {
+            "name": "age_adjusted_death_rate_per_100000",
+            "type": "number",
+            "description": "Deaths per 100,000, adjusted to the 2000 US standard population; not a crude death rate. Source decimal strings retained."
+          },
+          {
+            "name": "geographic_coverage",
+            "type": "string",
+            "description": "Death-rate geography: changing Death Registration States before 1933, United States from 1933. Early coverage is not the whole country."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "cause"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "life-expectancy",
+      "title": "Life expectancy at birth: all races, both sexes",
+      "description": "Historical CDC series, 1900–2018. Early geographic coverage changes; death rates before 1933 cover Death Registration States rather than the whole United States.",
+      "resourceName": "death-rates-life-expectancy",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 65,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Life expectancy (years)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "life_expectancy_years",
+            "stroke": "#111827",
+            "tip": true,
+            "filter": [
+              {
+                "field": "race",
+                "eq": "All Races"
+              },
+              {
+                "field": "sex",
+                "eq": "Both Sexes"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "mortality",
+      "title": "Age-adjusted mortality: all races, both sexes",
+      "description": "Historical CDC series, 1900–2018. Early geographic coverage changes; death rates before 1933 cover Death Registration States rather than the whole United States.",
+      "resourceName": "death-rates-life-expectancy",
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 65,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Deaths per 100,000 (2000 standard)"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "age_adjusted_death_rate_per_100000",
+            "stroke": "#111827",
+            "tip": true,
+            "filter": [
+              {
+                "field": "race",
+                "eq": "All Races"
+              },
+              {
+                "field": "sex",
+                "eq": "Both Sexes"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "death-rates-life-expectancy.json",
+    "url": "https://data.cdc.gov/resource/w9j2-ggv5.json?$limit=50000",
+    "bytes": 109667,
+    "sha256": "701ffb9ac15652c7a51a6762fd7bf9f61126590d2500876021924031aeef5b60",
+    "retrieved": "2026-12-10"
+  },
+  {
+    "file": "major-causes.json",
+    "url": "https://data.cdc.gov/resource/6rkc-nb2q.json?$limit=50000",
+    "bytes": 48711,
+    "sha256": "214b2eb33ac3260769ae751dabc296262a70e12421596a00959056ee7a48bb27",
+    "retrieved": "2026-12-10"
+  },
+  {
+    "file": "death-rates-metadata.json",
+    "url": "https://data.cdc.gov/api/views/w9j2-ggv5.json",
+    "bytes": 13754,
+    "sha256": "fd09989f22635036973a2d41b4bdf2585a943c006a7e5fa15072736ebf39ce04",
+    "retrieved": "2026-12-10"
+  },
+  {
+    "file": "major-causes-metadata.json",
+    "url": "https://data.cdc.gov/api/views/6rkc-nb2q.json",
+    "bytes": 11298,
+    "sha256": "47001c48fd640a859bc13f4ac146b648834d7dd6300663fa4e3cfc4b4bb3e89e",
+    "retrieved": "2026-12-10"
+  },
+  {
+    "file": "death-rates-count.json",
+    "url": "https://data.cdc.gov/resource/w9j2-ggv5.json?$select=count(*)",
+    "bytes": 19,
+    "sha256": "1fa1c99b491316b227e8cac771a90b3555f35c3d906e04c81eead7523bb0502c",
+    "retrieved": "2026-12-10"
+  },
+  {
+    "file": "major-causes-count.json",
+    "url": "https://data.cdc.gov/resource/6rkc-nb2q.json?$select=count(*)",
+    "bytes": 18,
+    "sha256": "9c1f786403423783272c329914cd72786f4b9f26a1613c823079e2e2b28676bb",
+    "retrieved": "2026-12-10"
+  }
+]
