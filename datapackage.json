@@ -125,7 +125,7 @@
   "views": [
     {
       "name": "life-expectancy",
-      "title": "Life expectancy at birth: all races, both sexes",
+      "title": "US life expectancy rose from 47 years in 1900 to 79 in 2018",
       "description": "Historical CDC series, 1900–2018. Early geographic coverage changes; death rates before 1933 cover Death Registration States rather than the whole United States.",
       "resourceName": "death-rates-life-expectancy",
       "specType": "plot",
