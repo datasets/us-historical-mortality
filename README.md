@@ -1,4 +1,4 @@
-Historical CDC/NCHS age-adjusted death rates and life expectancy from 1900 through 2018. It contains age-adjusted rates, not crude death rates or death counts, and does not extend past 2018.
+US life expectancy rose from 47 years in 1900 to 79 in 2018, and the age-adjusted death rate fell by 71%, from 2,518 to 724 per 100,000; in the 1918 flu year life expectancy dropped from 51 to 39. Historical CDC/NCHS age-adjusted death rates and life expectancy from 1900 through 2018. It contains age-adjusted rates, not crude death rates or death counts, and does not extend past 2018.
 
 ## What stands out
 

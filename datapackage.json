@@ -1,7 +1,7 @@
 {
   "name": "us-historical-mortality",
   "title": "US historical mortality and life expectancy",
-  "description": "CDC/NCHS historical age-adjusted death rates and life expectancy by race and sex, plus five selected causes of death, 1900–2018. Life expectancy fell from 51 to 39 in the 1918 flu year.",
+  "description": "US life expectancy rose from 47 years in 1900 to 79 in 2018, and the age-adjusted death rate fell by 71%, from 2,518 to 724 per 100,000; in the 1918 flu year life expectancy dropped from 51 to 39. CDC/NCHS historical age-adjusted death rates and life expectancy by race and sex, plus five selected causes of death, 1900–2018.",
   "status": "structured",
   "licenses": [
     {
@@ -163,7 +163,7 @@
     },
     {
       "name": "mortality",
-      "title": "Age-adjusted mortality: all races, both sexes",
+      "title": "The US age-adjusted death rate fell by 71% between 1900 and 2018",
       "description": "Historical CDC series, 1900–2018. Early geographic coverage changes; death rates before 1933 cover Death Registration States rather than the whole United States.",
       "resourceName": "death-rates-life-expectancy",
       "specType": "plot",
