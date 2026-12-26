@@ -125,8 +125,8 @@
   "views": [
     {
       "name": "life-expectancy",
-      "title": "US life expectancy rose from 47 years in 1900 to 79 in 2018",
-      "description": "Historical CDC series, 1900–2018. Early geographic coverage changes; death rates before 1933 cover Death Registration States rather than the whole United States.",
+      "title": "US life expectancy fell to 39 in 1918, the year of the great flu",
+      "description": "Life expectancy at birth, 1900 to 2018. Historical CDC series, 1900–2018. Early geographic coverage changes; death rates before 1933 cover Death Registration States rather than the whole United States.",
       "resourceName": "death-rates-life-expectancy",
       "specType": "plot",
       "spec": {
@@ -157,6 +157,22 @@
                 "eq": "Both Sexes"
               }
             ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1918,
+                "v": 39.1,
+                "label": "1918: 39 years"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dx": 10,
+            "dy": 4,
+            "textAnchor": "start"
           }
         ]
       }
